@@ -74,7 +74,7 @@ I am committed to continuous learning and at every stage of my career I look for
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JoseABermudez57&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=vue-dark&locale=en&hide_border=false" height="200" alt="stats graph"  />
+  <!-- <img src="https://github-readme-stats.vercel.app/api?username=JoseABermudez57&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=vue-dark&locale=en&hide_border=false" height="200" alt="stats graph"  /> -->
   <img src="https://streak-stats.demolab.com?user=JoseABermudez57&locale=en&mode=daily&theme=vue-dark&hide_border=false&border_radius=5" height="200" alt="streak graph"  />
 </div>
 
